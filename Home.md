@@ -22,7 +22,7 @@ Los hilos, OTOH son solo hilos de ejecución. Básicamente, no son más que un p
 El modelo actor opera en el paso de mensajes. Los procesos individuales (actores) pueden enviar mensajes de forma asíncrona entre sí. Lo que distingue esto de lo que normalmente consideramos el modelo de subprocesos es que (al menos en teoría) no hay un estado compartido. Y si uno cree (creo que con razón) que el estado compartido es la raíz de todos los males, entonces el modelo del actor se vuelve muy atractivo.  
 Sin embargo, no debemos emocionarnos demasiado. El modelo de actor no hace (contrariamente a algunas alegaciones) que sea imposible tener puntos muertos. El modelo de actor tampoco le impide tener contienda por recursos entre diferentes procesos, por ejemplo, colas de mensajes. El modelo solo está "sin bloqueo" por encima de cierto nivel. En un nivel inferior, para coordinar las colas de mensajes, aún se requiere el bloqueo.
 
-bibliografía.-
+## Bibliografía
 
 Conceptos básicos de HTML. (s/f). Mozilla.org. Recuperado el 26 de mayo de 2022, de https://developer.mozilla.org/es/docs/Learn/Getting_started_with_the_web/HTML_basics
 
